@@ -1,0 +1,27 @@
+# ── 本地验证 / 探针（不参与打包；需要跑 npm run verify 时本地留一份即可）──
+.dsh-probe/
+.dsh-acl-out/
+.tr-shots/
+tr-node-root/
+
+# ── 历史截图与设计原型（验收过程留档，不进版本库）──
+1440/
+out/
+.backups/
+prototypes/
+
+# ── 根目录一次性调试脚本与临时文件 ──
+.probe-map.js
+.t-mc.mjs
+tr-node.txt
+
+# 与本插件无关的安装脚本（Hex 应用安装器，误放）
+install-windows.ps1
+
+# ── 临时 / 损坏副本 ──
+*.mojibake
+*.tmp
+*.log
+
+# ── 依赖与本地工具缓存 ──
+node_modules/

@@ -1,0 +1,33 @@
+export const __testing = {
+  createHandler,
+  overviewPayload,
+  overviewPayloadAsync,
+  overviewReadTranscript,
+  overviewListTranscripts,
+  // Getters: the caches are declared in the module fragment that follows this
+  // one, so they are still in their temporal dead zone while this object is
+  // created.
+  get OVERVIEW_PAYLOAD_CACHE() { return OVERVIEW_PAYLOAD_CACHE; },
+  get OVERVIEW_TURN_CACHE() { return OVERVIEW_TURN_CACHE; },
+  resolveRoot,
+  rootForRequest,
+  sanitizeAppearance,
+  readAppearance,
+  writeAppearance,
+  applyWindowOpacity,
+  loadWin32,
+  appearanceFilePath,
+  relativeToRoot,
+  resolveInside,
+  searchNames,
+  searchContents,
+  resolveShell,
+  notificationPayload,
+  pushNotification,
+  runGit,
+  resolveGitRoot,
+  parsePorcelainZ,
+  gitStatusLetter,
+  localizedText,
+  BASE_PATH,
+};
